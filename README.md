@@ -11,6 +11,7 @@ No team behind me, and none needed: the admin and grunt work that eats a solo de
 | Project | What it is |
 |---|---|
 | [neurogenesis-dev](https://github.com/neurogenesisdev/neurogenesis-dev) | My own site, [neurogenesis.dev](https://neurogenesis.dev): bilingual EN/DE, Astro, Tailwind CSS, TypeScript, deployed to Cloudflare Pages by GitHub Actions |
+| [memogenesis](https://github.com/neurogenesisdev/memogenesis) | AI flashcards from any text: serverless API, web app, Anki add-on and browser extension. A solo SaaS attempt, built January to April 2026 and never launched; development paused |
 | [site-template](https://github.com/neurogenesisdev/site-template) | First version of my starter for small German client sites: legal pages, a Lighthouse gate and a human-run deploy |
 
 More on [neurogenesis.dev/projects](https://neurogenesis.dev/projects).
